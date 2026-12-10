@@ -5,6 +5,8 @@ The starting point was an intentionally inaccessible page from Scrimba's
 accessible web development course. Every lesson became its own issue, branch
 and pull request, so the commit history doubles as a log of the fixes.
 
+Live site: [https://wcag-project.netlify.app/](https://wcag-project.netlify.app/)
+
 ## What was fixed
 
 - **Semantic structure.** Replaced generic wrappers with `nav`, `main`,
